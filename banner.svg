@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="t d">
+  <title id="t">Harsh Poonia. I build Python tools that find hidden failures and show the evidence.</title>
+  <desc id="d">A timeline of a real leaked API key: added to code in December 2023, deleted in June 2026, and still in git history.</desc>
+  <style>
+    .bg{fill:#F3F6FA}.ink{fill:#1B2A41}.soft{fill:#52627A}.leak{fill:#C2255C}
+    .line{stroke:#6B7C93}.hot{stroke:#C2255C}.ring{fill:#F3F6FA;stroke:#C2255C}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+    .date{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .tail{stroke-dasharray:14 12;animation:drift 2.4s linear infinite}
+    @keyframes drift{to{stroke-dashoffset:-52}}
+    @media (prefers-reduced-motion:reduce){.tail{animation:none}}
+    @media (prefers-color-scheme:dark){
+      .bg{fill:#1B2A41}.ink{fill:#F3F6FA}.soft{fill:#B4C1D3}.leak{fill:#FF8FB1}
+      .line{stroke:#8FA0B8}.hot{stroke:#FF8FB1}.ring{fill:#1B2A41;stroke:#FF8FB1}
+    }
+  </style>
+  <rect class="bg" width="800" height="380" rx="12"/>
+  <text class="ink" x="40" y="88" font-size="64" font-weight="800" letter-spacing="-1.5">Harsh Poonia</text>
+  <text class="ink" x="40" y="142" font-size="30">I build Python tools that find hidden</text>
+  <text class="ink" x="40" y="180" font-size="30">failures and show the evidence.</text>
+  <g fill="none" stroke-width="7">
+    <path class="line" d="M0 258H50"/>
+    <path class="hot" d="M50 258H330"/>
+    <path class="hot tail" d="M330 258H800"/>
+  </g>
+  <circle class="leak" cx="50" cy="258" r="13"/>
+  <circle class="ring" cx="330" cy="258" r="11" stroke-width="6"/>
+  <text class="soft date" x="40" y="312" font-size="25">Dec 2023</text>
+  <text class="ink" x="40" y="345" font-size="27">API key added</text>
+  <text class="soft date" x="318" y="312" font-size="25">Jun 2026</text>
+  <text class="ink" x="318" y="345" font-size="27">Key deleted</text>
+  <text class="leak" x="550" y="312" font-size="27" font-weight="700">Still in</text>
+  <text class="leak" x="550" y="345" font-size="27" font-weight="700">git history</text>
+</svg>
